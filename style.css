@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+  height: min(100vh, 300px)
+}
+
+body {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 1rem;
+  background-color: rgb(230, 241, 250);
+  width: 100%;
+  min-height: 100vh;
+  
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-block: clamp(0.625rem, 2vw, 1.25rem);
+  font-weight: 800;
+  font-size: clamp(1rem, 3vw, 2rem);
+  padding-inline: clamp(0.25rem, 2vw, 1.5rem);
+  background-color: rgb(230, 241, 250);
+  z-index: 1000;
+  border-bottom: 2px solid rgb(210, 220, 235);
+}
+
+h1 {
+  font-family: serif;
+}
+
+h2 {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  margin-block: clamp(0.3125rem, 2vw, 1rem);
+  border-left: 10px solid rgb(169, 43, 43);
+  padding-inline-start: clamp(0.3125rem, 2vw, 1rem);
+}
+
+p {
+  line-height: 1.5;
+}
+
+.nav-links a {
+  text-decoration: none;
+  margin-inline-start: clamp(0.9375rem, 2vw, 1rem);
+  color:rgb(58, 117, 160);
+  padding: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.container {
+  margin-block-start: clamp(5.25rem, 10vw, 8.25rem);
+  padding-inline: clamp(0.625rem, 2vw, 1rem);
+  display: grid;
+  grid-template-rows: 1fr;
+  gap: clamp(0.5rem, 2vw, 1rem);
+}
+
+
+.origin {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.grid-item {
+  background-color: rgb(216, 236, 246);
+  padding: clamp(0.625rem, 2vw, 0.625rem);
+}
+
+ul {
+  padding-left: 1rem;
+}
+
+li {
+  margin-block-end: 1rem;
+}
+
+.current-project {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media screen and (min-width: 600px) {
+  .origin {
+    display: flex;
+    flex-direction: row;
+    gap: clamp(0.5rem, 2vw, 1rem);
+  }
+
+  .current-project {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+a:hover {
+  background-color: rgb(97, 143, 143);
+}
+
